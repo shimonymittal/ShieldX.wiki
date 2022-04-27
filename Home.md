@@ -1,4 +1,4 @@
-![](blob:https://web.whatsapp.com/07211b42-6785-449a-8d73-5b996aeb694c)# Weekly Report 1
+# Weekly Report 1
 
 This report consists of our targets which we wanted to achieve in our first week and goals of upcoming week. We worked on the requirements and task distribution so that each participant has a clear and defined role. The progress is as follows:
 
