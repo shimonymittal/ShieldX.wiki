@@ -50,6 +50,6 @@ This report consists of our targets which we wanted to achieve in our first week
 * 	Work intensively on requirement analysis. (All members)
 * 	Market research to introduce features. (Shimony, Pritha)
 * 	Complete design and implementation of Dashboard and 'New 
-        Activity' screen. (Pritha Ghoshal).
+        Activity' screen. (Pritha Ghosal).
 
 
