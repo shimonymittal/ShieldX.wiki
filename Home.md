@@ -21,7 +21,7 @@ This report consists of our targets which we wanted to achieve in our first week
 * 	Input in team meetings regarding requirements.
 * 	Blog writing. 
 * 	Making and presenting Team Presentations.
-## Pritha Ghoshal
+## Pritha Ghosal
 * 	Application Dashboard page creation.
 * 	New activity page creation UI. 
 * 	Finalizing the logo.
